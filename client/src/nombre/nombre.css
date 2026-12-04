@@ -1,0 +1,111 @@
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+body {
+  background-color: #c4d3b5;
+  background-image: url(../img/fondoNombre.png);
+  font-family: Georgia, serif;
+  background-size: cover;
+  background-position: center;
+}
+.container-form {
+  border: 2px solid #8da783;
+  border-radius: 25px;
+  padding: 55px;
+  background-color: rgba(220, 230, 211, 0.95);
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 8px 20px rgba(64, 91, 67, 0.18);
+}
+.form-label {
+  display: block;
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 30px;
+
+  color: #405b43;
+  margin-bottom: 25px;
+}
+
+.form-control {
+  height: 55px;
+  font-size: 20px;
+  background-color: #f8faf6;
+  border: 1px solid #a3b99b;
+  color: #405b43;
+}
+
+.form-control:focus {
+  border-color: #718e70;
+  box-shadow: 0 0 0 0.2rem rgba(113, 142, 112, 0.2);
+}
+
+button.btn.btn-primary {
+  background-color: #718e70;
+  border-color: #718e70;
+  color: white;
+  height: 55px;
+  font-size: 20px;
+}
+
+button.btn.btn-primary:hover {
+  background-color: #587457;
+  border-color: #587457;
+}
+
+button.btn.btn-primary:focus {
+  box-shadow: 0 0 0 0.25rem rgba(113, 142, 112, 0.4);
+}
+
+.logo-florea {
+  display: block;
+  max-width: 200px;
+  max-height: 200px;
+  object-fit: contain;
+  margin: 0 auto 0px auto;
+}
+
+[data-bs-theme="dark"] body {
+  background-color: #121a17;
+  background-image: none;
+}
+
+[data-bs-theme="dark"] .container-form {
+  background-color: rgba(26, 40, 35, 0.97);
+  border-color: #456b57;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+[data-bs-theme="dark"] .form-label {
+  color: #d1dfd1;
+}
+
+[data-bs-theme="dark"] .form-control {
+  background-color: #263a32;
+  border-color: #587457;
+  color: #ffffff;
+}
+
+[data-bs-theme="dark"] .form-control::placeholder {
+  color: #b5c5bc;
+}
+
+[data-bs-theme="dark"] .form-control:focus {
+  border-color: #a8c5a8;
+  box-shadow: 0 0 0 0.2rem rgba(168, 197, 168, 0.2);
+}
+
+/* Botón enviar */
+[data-bs-theme="dark"] button.btn.btn-primary {
+  background-color: #456b57;
+  border-color: #456b57;
+}
+
+[data-bs-theme="dark"] button.btn.btn-primary:hover {
+  background-color: #587e65;
+  border-color: #587e65;
+}

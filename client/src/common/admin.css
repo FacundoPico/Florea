@@ -1,0 +1,16 @@
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+@media (max-width: 576px) {
+  .container-form {
+    padding: 25px;
+  }
+}

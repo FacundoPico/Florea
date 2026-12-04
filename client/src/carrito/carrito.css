@@ -1,0 +1,15 @@
+body {
+  padding-top: 100px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  background: #f8f4ee;
+}
+.resumen-carrito {
+  padding: 25px;
+
+  border-radius: 15px;
+  max-width: 400px;
+  margin-left: auto;
+}

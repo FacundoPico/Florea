@@ -1,0 +1,109 @@
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  padding-top: 100px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  background-color: #c4d3b5;
+  background-image: url(../img/fondoproductos.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.card-img-top {
+  height: 400px;
+  object-fit: cover;
+  width: 100%;
+}
+main {
+  flex: 1;
+  width: 100%;
+}
+.placeholder-footer-header {
+  border: 2px dashed red;
+  color: red;
+  text-align: center;
+  padding: 18px 18px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.btn-custom-filtro {
+  background-color: #2d4f44;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.titulo-filtro {
+  color: #2d4f44;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 1rem;
+}
+
+#paginacion {
+  padding: 15px;
+  margin-top: 30px;
+}
+
+.btn-paginacion {
+  background-color: #2d4f44;
+  color: white;
+  border: 2px solid #2d4f44;
+  border-radius: 20px;
+  padding: 8px 22px;
+  font-weight: bold;
+}
+
+.btn-paginacion:hover {
+  background-color: #8da783;
+  border-color: #8da783;
+}
+
+.btn-paginacion:disabled {
+  background-color: #aab9a1;
+  border-color: #aab9a1;
+  color: #f8f4ee;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.texto-paginacion {
+  color: #2d4f44;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  min-width: 120px;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .sidebar-filtro {
+    padding-top: 10vh;
+  }
+}
+
+@media (max-width: 576px) {
+  #paginacion {
+    gap: 10px;
+  }
+
+  .btn-paginacion {
+    padding: 7px 14px;
+    font-size: 0.75rem;
+  }
+
+  .texto-paginacion {
+    font-size: 0.8rem;
+    min-width: 90px;
+  }
+}
